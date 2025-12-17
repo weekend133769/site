@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">GameZone</div>
+      <nav>
+        <a href="index.html">Коллекция</a>
+        <a href="info.html">Обзор игры</a>
+        <a href="form.html" class="active">Регистрация</a>
+      </nav>
+    </header>
+
+    <main class="form-wrapper">
+      <div class="form-box">
+        <h2>Вступить в клуб</h2>
+        <p class="subtitle">Зарегистрируйтесь, чтобы сохранять прогресс.</p>
+
+        <form id="regForm">
+          <div class="field">
+            <label for="username">Никнейм</label>
+            <input type="text" id="username" placeholder="Ваш ник" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="name@example.com" />
+          </div>
+
+          <div class="field">
+            <label for="password">Пароль</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Придумайте пароль"
+            />
+          </div>
+
+          <button type="submit" class="submit-btn">Зарегистрироваться</button>
+        </form>
+
+        <p id="messageArea" class="status-msg"></p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Работу выполнил: <span>Трофимов Никита Евгеньевич</span></p>
+      <p>Группа: <span>1032</span></p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
